@@ -36,7 +36,7 @@ USB 2.0 UVC camera module with 16MP auto-focus camera, up to 4656x3496 @15fps an
     </tr>
     <tr>
       <td>Image Color</td>
-      <td>Colours</td>
+      <td>Color</td>
     </tr>
     <tr>
       <td>Shutter type</td>
